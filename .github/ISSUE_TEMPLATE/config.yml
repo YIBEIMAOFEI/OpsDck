@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全问题
+    url: https://github.com/YIBEIMAOFEI/OpsDck/security/advisories/new
+    about: 请勿用公开 issue 报告漏洞，走私密漏洞报告流程
+  - name: 使用问题
+    url: https://github.com/YIBEIMAOFEI/OpsDck/discussions
+    about: 装不上、连不通、不会用，先来 Discussions 问

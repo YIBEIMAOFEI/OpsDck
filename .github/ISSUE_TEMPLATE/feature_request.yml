@@ -1,0 +1,33 @@
+name: 功能建议
+description: 想要的能力、想改的体验
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先看一眼 README 的「使用边界」，有些东西是有意不做的（多租户、跨机器部署、原生移动端等）。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题
+      description: 描述遇到过什么麻烦，比直接给方案更有用
+      placeholder: 每次排查容器占用都要先在终端敲命令，再去面板里对一遍名字……
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 设想怎么做
+      description: 有想法就写，没有也可以
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 现在怎么绕过
+      description: 目前用别的方式怎么解决，能说明这个需求有多急
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认
+      options:
+        - label: 我读过 README 的「使用边界」，这个建议不在明确不做的范围里
+          required: true

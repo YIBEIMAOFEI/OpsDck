@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-portable/
+.cache/
+.tmp/
+*.log
+*.local
+*.pem
+.env*
+*.tsbuildinfo
